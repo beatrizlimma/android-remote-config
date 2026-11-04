@@ -11,8 +11,8 @@
   },
   "monitoring": {
     "pollIntervalMs":50000,
-    "attentionPercent": 20.0,
-    "criticalPercent": 10.0
+    "attentionPercent": 15.0,
+    "criticalPercent": 5.0
   },
   "policies": {
     "NORMAL": {
