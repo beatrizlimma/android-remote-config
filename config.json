@@ -16,6 +16,8 @@
   },
   "policies": {
     "NORMAL": {
+      "cpuEnabled": true,
+      "cpuIntervalMs": 60000,
       "crashEnabled": true,
       "crashIntervalMs": 60000,
       "memoryEnabled": true,
@@ -28,6 +30,8 @@
       "sendIntervalMs": 300000
     },
     "ATTENTION": {
+      "cpuEnabled": true,
+      "cpuIntervalMs": 300000,
       "crashEnabled": true,
       "crashIntervalMs": 300000,
       "memoryEnabled": true,
@@ -40,6 +44,8 @@
       "sendIntervalMs": 0
     },
     "CRITICAL": {
+      "cpuEnabled": true,
+      "cpuIntervalMs": 60000,
       "crashEnabled": false,
       "crashIntervalMs": 900000,
       "memoryEnabled": true,
