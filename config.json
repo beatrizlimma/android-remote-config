@@ -11,10 +11,16 @@
   },
   "monitoring": {
     "pollIntervalMs":50000,
+    
     "attentionPercent": 20.0,
     "criticalPercent": 10.0,
     "attentionExitPercent": 25.0,
-    "criticalExitPercent": 15.0
+    "criticalExitPercent": 15.0,
+
+    "recoveryThresholdMs": 50000,
+    "healthAlertStartDays": 3,
+    "healthAlertIntervalDays": 3 
+ 
   },
   "policies": {
     "NORMAL": {
